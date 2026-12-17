@@ -1,0 +1,349 @@
+[
+ {
+  "id": "L10",
+  "name": "Lederwerkstatt aus Trujillo",
+  "typ": "Laden / Markt",
+  "region": "Trujillo",
+  "gewerk": "Ledersandalen, punzierte Ledertaschen",
+  "kontakt": "",
+  "gruppe": "Leder",
+  "bilder": [
+   "121.jpg",
+   "122.jpg",
+   "123.jpg",
+   "127.jpg",
+   "128.jpg",
+   "129.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M06",
+  "name": "Stickerei aus Ayacucho",
+  "typ": "Messestand",
+  "region": "Ayacucho",
+  "gewerk": "Stickerei (Kissen, Taschen, Hüte)",
+  "kontakt": "",
+  "gruppe": "Stickerei",
+  "bilder": [
+   "075.jpg",
+   "076.jpg",
+   "077.jpg",
+   "078.jpg",
+   "079.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M03",
+  "name": "Strick aus Huancavelica",
+  "typ": "Messestand",
+  "region": "Huancavelica",
+  "gewerk": "Textil (Strick, Pompons, Mützen)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "063.jpg",
+   "064.jpg",
+   "065.jpg",
+   "060.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M04",
+  "name": "Weberei aus Ayacucho",
+  "typ": "Messestand",
+  "region": "Ayacucho",
+  "gewerk": "Textil (Teppiche, Wandbehänge)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "067.jpg",
+   "068.jpg",
+   "069.jpg",
+   "070.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M08",
+  "name": "Weberei aus Lima",
+  "typ": "Messestand",
+  "region": "Lima",
+  "gewerk": "Textil (gewebte Bildteppiche)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "091.jpg",
+   "092.jpg",
+   "093.jpg",
+   "097.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "L04",
+  "name": "Lederwerkstatt aus Lima",
+  "typ": "Laden / Markt",
+  "region": "Lima",
+  "gewerk": "Möbel aus punziertem Leder, Alpaka-Pullover und Capas, Keramik; Reparatur, Export und Versand",
+  "kontakt": "",
+  "gruppe": "Leder",
+  "bilder": [
+   "003.jpg",
+   "006.jpg",
+   "007.jpg",
+   "008.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "L07",
+  "name": "Strick aus Region offen",
+  "typ": "Laden / Markt",
+  "region": "Region offen",
+  "gewerk": "Alpaka-Kleidung, Ponchos",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "018.jpg",
+   "019.jpg",
+   "020.jpg",
+   "021.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M02",
+  "name": "Strick aus Huancavelica",
+  "typ": "Messestand",
+  "region": "Huancavelica",
+  "gewerk": "Textil (Mützen, Handschuhe, Schals)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "059.jpg",
+   "053.jpg",
+   "054.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M05",
+  "name": "Strick aus Huancavelica",
+  "typ": "Messestand",
+  "region": "Huancavelica",
+  "gewerk": "Textil (Pullover, Ponchos)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "072.jpg",
+   "073.jpg",
+   "074.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M13",
+  "name": "Lederwerkstatt aus Tacna",
+  "typ": "Messestand",
+  "region": "Tacna",
+  "gewerk": "Leder (Taschen, Geldbörsen)",
+  "kontakt": "",
+  "gruppe": "Leder",
+  "bilder": [
+   "109.jpg",
+   "110.jpg",
+   "111.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M22",
+  "name": "Kunsthandwerk aus Region offen",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Holz (Intarsienbilder)",
+  "kontakt": "",
+  "gruppe": "Holz & Metall",
+  "bilder": [
+   "087.jpg",
+   "088.jpg",
+   "089.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M23",
+  "name": "Kunsthandwerk aus Moquegua",
+  "typ": "Messestand",
+  "region": "Moquegua",
+  "gewerk": "Metall (Kupfer-Treibarbeit)",
+  "kontakt": "",
+  "gruppe": "Holz & Metall",
+  "bilder": [
+   "100.jpg",
+   "101.jpg",
+   "102.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M25",
+  "name": "Strick aus Region offen",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Textil (Baby-Alpaka, Linea artesanal)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "105.jpg",
+   "107.jpg",
+   "108.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M07",
+  "name": "Stickerei aus Ayacucho",
+  "typ": "Messestand",
+  "region": "Ayacucho",
+  "gewerk": "Textil / Stickerei",
+  "kontakt": "",
+  "gruppe": "Stickerei",
+  "bilder": [
+   "082.jpg",
+   "083.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M18",
+  "name": "Flechtwerk aus San Martín",
+  "typ": "Messestand",
+  "region": "San Martín",
+  "gewerk": "Pflanzenfasern (Hüte, Taschen)",
+  "kontakt": "",
+  "gruppe": "Pflanzenfasern",
+  "bilder": [
+   "084.jpg",
+   "085.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M27",
+  "name": "Malerei aus Region offen",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Malerei",
+  "kontakt": "",
+  "gruppe": "Malerei",
+  "bilder": [
+   "114.jpg",
+   "115.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M09",
+  "name": "Weberei aus Junín",
+  "typ": "Messestand",
+  "region": "Junín",
+  "gewerk": "Textil (Ponchos, Weberei)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "094.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M15",
+  "name": "Weberei aus Ucayali",
+  "typ": "Messestand",
+  "region": "Ucayali",
+  "gewerk": "Textil (Shipibo-Muster, Kleider)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "116.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M24",
+  "name": "Stickerei aus Region offen",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Stickerei / Kleidung",
+  "kontakt": "",
+  "gruppe": "Stickerei",
+  "bilder": [
+   "104.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M26",
+  "name": "Flechtwerk aus Region offen",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Kunsthandwerk gemischt",
+  "kontakt": "",
+  "gruppe": "Pflanzenfasern",
+  "bilder": [
+   "113.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "L06",
+  "name": "Weberei aus Cusco",
+  "typ": "Laden / Markt",
+  "region": "Cusco",
+  "gewerk": "Weberei",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "016.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "L08",
+  "name": "Laden aus Cusco",
+  "typ": "Laden / Markt",
+  "region": "Cusco",
+  "gewerk": "Kunsthandwerk, Schmuck, Pullover, Plüschtiere, Felle; Groß- und Einzelhandel",
+  "kontakt": "",
+  "gruppe": "Läden & Märkte",
+  "bilder": [
+   "024.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ }
+]
