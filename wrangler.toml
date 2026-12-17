@@ -1,0 +1,21 @@
+name = "procraftskills-v3"
+main = "index.ts"
+compatibility_date = "2026-11-01"
+
+# wie space: Variablen/Geheimnisse aus dem Cloudflare-Dashboard bleiben bei jedem Git-Push erhalten
+keep_vars = true
+
+# app.html wird als Text in den Worker eingebaut
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = false
+
+# v2: Bilder und Logo als statische Dateien (public/bilder, public/logo); der Worker liefert / und /api
+[assets]
+directory = "./public"
+
+# v3: hochgeladene Fotos und Beiträge (vorher in Cloudflare → R2 den Bucket „procraftskills-bilder“ anlegen)
+[[r2_buckets]]
+binding = "BILDER"
+bucket_name = "procraftskills-bilder"

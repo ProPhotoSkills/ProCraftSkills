@@ -1,0 +1,591 @@
+[
+ {
+  "id": "L10",
+  "name": "Sandalen & Leder aus Trujillo",
+  "typ": "Laden / Markt",
+  "region": "Trujillo",
+  "gewerk": "Ledersandalen, punzierte Ledertaschen",
+  "kontakt": "1) Artesanía María José („Señora María“) – Feria Artesanal El Erizo, Av. La Rivera 735, Huanchaco · 972 813 204 · 972 301 751 | 2) Artesano „Negro José“ – „Trabajo hecho con manos trujillanas“ (keine Kontaktdaten) | 3) Mvelmar – Kunsthandwerk und Weihnachtsartikel, Av. Lloque Yupanqui Nº 385, Urb. Santa María I Etapa, Trujillo · 935 628 219 · Facebook: MVELMAR",
+  "gruppe": "Leder",
+  "bilder": [
+   "121.jpg",
+   "122.jpg",
+   "123.jpg",
+   "127.jpg",
+   "128.jpg",
+   "129.jpg"
+  ],
+  "karten": [
+   "119.jpg",
+   "120.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "M02",
+  "name": "Multiservicios Artesanía Textiles Taype",
+  "typ": "Messestand Nr. 80",
+  "region": "Huancavelica",
+  "gewerk": "Textil (Mützen, Handschuhe, Schals)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "057.jpg",
+   "058.jpg",
+   "059.jpg",
+   "053.jpg",
+   "054.jpg",
+   "056.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M03",
+  "name": "Edmundo Carbajal de la Cruz",
+  "typ": "Messestand Nr. 81",
+  "region": "Huancavelica",
+  "gewerk": "Textil (Strick, Pompons, Mützen)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "063.jpg",
+   "064.jpg",
+   "065.jpg",
+   "060.jpg",
+   "061.jpg",
+   "062.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M06",
+  "name": "Galería Art…",
+  "typ": "Messestand",
+  "region": "Ayacucho",
+  "gewerk": "Stickerei (Kissen, Taschen, Hüte)",
+  "kontakt": "",
+  "gruppe": "Stickerei",
+  "bilder": [
+   "075.jpg",
+   "076.jpg",
+   "077.jpg",
+   "078.jpg",
+   "079.jpg",
+   "080.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M04",
+  "name": "Marcelino Ochoa Sosa",
+  "typ": "Messestand Nr. 77",
+  "region": "Ayacucho",
+  "gewerk": "Textil (Teppiche, Wandbehänge)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "067.jpg",
+   "068.jpg",
+   "069.jpg",
+   "070.jpg",
+   "066.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M08",
+  "name": "Constantino Laura Taboada",
+  "typ": "Messestand Nr. 95",
+  "region": "Lima",
+  "gewerk": "Textil (gewebte Bildteppiche)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "091.jpg",
+   "092.jpg",
+   "093.jpg",
+   "097.jpg",
+   "090.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "L04",
+  "name": "Artesanías Killari",
+  "typ": "Laden",
+  "region": "Lima",
+  "gewerk": "Möbel aus punziertem Leder, Alpaka-Pullover und Capas, Keramik; Reparatur, Export und Versand",
+  "kontakt": "Carlos Espinoza · Gran Mercado Inca, Av. La Marina 884, Tdas. 5 y 22-B, Pueblo Libre, Lima · WhatsApp 921 675 325 · 926 199 235",
+  "gruppe": "Leder",
+  "bilder": [
+   "003.jpg",
+   "006.jpg",
+   "007.jpg",
+   "008.jpg"
+  ],
+  "karten": [
+   "010.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "L07",
+  "name": "Soncco Alpaca",
+  "typ": "Laden",
+  "region": "Region offen",
+  "gewerk": "Alpaka-Kleidung, Ponchos",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "018.jpg",
+   "019.jpg",
+   "020.jpg",
+   "021.jpg"
+  ],
+  "karten": [
+   "017.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "M05",
+  "name": "Maritza Salvatierra Huayra",
+  "typ": "Messestand Nr. 82",
+  "region": "Huancavelica",
+  "gewerk": "Textil (Pullover, Ponchos)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "072.jpg",
+   "073.jpg",
+   "074.jpg",
+   "071.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M13",
+  "name": "Obet Cuito Soto",
+  "typ": "Messestand Nr. 56",
+  "region": "Tacna",
+  "gewerk": "Leder (Taschen, Geldbörsen)",
+  "kontakt": "",
+  "gruppe": "Leder",
+  "bilder": [
+   "109.jpg",
+   "110.jpg",
+   "111.jpg",
+   "112.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M25",
+  "name": "Camélida – Baby-Alpaka",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Textil (Baby-Alpaka, Linea artesanal)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "105.jpg",
+   "107.jpg",
+   "108.jpg"
+  ],
+  "karten": [
+   "106.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "M07",
+  "name": "Tania García Meza",
+  "typ": "Messestand Nr. 71",
+  "region": "Ayacucho",
+  "gewerk": "Textil / Stickerei",
+  "kontakt": "",
+  "gruppe": "Stickerei",
+  "bilder": [
+   "082.jpg",
+   "083.jpg",
+   "081.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M18",
+  "name": "Celinda López Villacorta",
+  "typ": "Messestand Nr. 15",
+  "region": "San Martín",
+  "gewerk": "Pflanzenfasern (Hüte, Taschen)",
+  "kontakt": "",
+  "gruppe": "Pflanzenfasern",
+  "bilder": [
+   "084.jpg",
+   "085.jpg",
+   "126.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M22",
+  "name": "Holz-Intarsien",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Holz (Intarsienbilder)",
+  "kontakt": "",
+  "gruppe": "Holz & Metall",
+  "bilder": [
+   "087.jpg",
+   "088.jpg",
+   "089.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M23",
+  "name": "Kupferreliefs „Ilo-Perú“",
+  "typ": "Messestand",
+  "region": "Moquegua",
+  "gewerk": "Metall (Kupfer-Treibarbeit)",
+  "kontakt": "",
+  "gruppe": "Holz & Metall",
+  "bilder": [
+   "100.jpg",
+   "101.jpg",
+   "102.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M09",
+  "name": "Juan Ascencio Silva",
+  "typ": "Messestand Nr. 60",
+  "region": "Junín",
+  "gewerk": "Textil (Ponchos, Weberei)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "094.jpg",
+   "095.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M15",
+  "name": "Ermelinda Pinedo López",
+  "typ": "Messestand Nr. 11",
+  "region": "Ucayali",
+  "gewerk": "Textil (Shipibo-Muster, Kleider)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "116.jpg",
+   "118.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M27",
+  "name": "Amazonas-Malerei",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Malerei",
+  "kontakt": "",
+  "gruppe": "Malerei",
+  "bilder": [
+   "114.jpg",
+   "115.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "L08",
+  "name": "Artesanías „El Arco“",
+  "typ": "Laden",
+  "region": "Cusco",
+  "gewerk": "Kunsthandwerk, Schmuck, Pullover, Plüschtiere, Felle; Groß- und Einzelhandel",
+  "kontakt": "Alex Abanto (Inhaber) · Plaza San Francisco Nº 365, Cusco · 983 144 499",
+  "gruppe": "Läden & Märkte",
+  "bilder": [
+   "024.jpg"
+  ],
+  "karten": [
+   "022.jpg",
+   "023.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "L06",
+  "name": "Chaska Textile Center",
+  "typ": "Laden / Webzentrum",
+  "region": "Cusco",
+  "gewerk": "Weberei",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "016.jpg"
+  ],
+  "karten": [
+   "015.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "M01",
+  "name": "Asoc. de Productores Agropecuarios y Artesanía Mosoq Ruracuna",
+  "typ": "Messestand",
+  "region": "Huancavelica",
+  "gewerk": "Textil (Strick, Weberei)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "052.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M10",
+  "name": "Alpacart",
+  "typ": "Messestand Nr. 59",
+  "region": "Junín",
+  "gewerk": "Textil (Alpaka-Strick)",
+  "kontakt": "",
+  "gruppe": "Strick",
+  "bilder": [
+   "096.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M11",
+  "name": "Casa de los Huayruros",
+  "typ": "Messestand",
+  "region": "Junín",
+  "gewerk": "Textil / Schmuck",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "098.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M12",
+  "name": "Noe Mamani Ccajiavilca",
+  "typ": "Messestand Nr. 44",
+  "region": "Cusco",
+  "gewerk": "Malerei",
+  "kontakt": "",
+  "gruppe": "Malerei",
+  "bilder": [
+   "103.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M14",
+  "name": "Shinanti Perú",
+  "typ": "Messestand Nr. 09",
+  "region": "Ucayali",
+  "gewerk": "Holzschnitzerei (Talla)",
+  "kontakt": "",
+  "gruppe": "Holz & Metall",
+  "bilder": [
+   "117.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M16",
+  "name": "Emilda Sánchez Barbarán",
+  "typ": "Messestand Nr. 12",
+  "region": "Ucayali",
+  "gewerk": "Textil",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "124.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M17",
+  "name": "Rosario Colina Arrollo",
+  "typ": "Messestand Nr. 17",
+  "region": "Pasco",
+  "gewerk": "Textil (Kleidung)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "125.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M19",
+  "name": "Adelina Maldonado Agustín",
+  "typ": "Messestand Nr. 13",
+  "region": "Ucayali",
+  "gewerk": "Textil",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "130.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M20",
+  "name": "Mary Rodríguez Isuiza",
+  "typ": "Messestand Nr. 16",
+  "region": "San Martín",
+  "gewerk": "Textil (Weberei)",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "137.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M21",
+  "name": "Yolanda Llontop – Muchik Arte y Moda",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Stickerei (Bordadora tradicional): Kleidung, Marinera-Kostüme, Tischwäsche, Gürtelweberei",
+  "kontakt": "Yolanda Llontop Chavesta · 9480270?? (unscharf) · yola_leo71@hotmail.com (unscharf)",
+  "gruppe": "Stickerei",
+  "bilder": [],
+  "karten": [
+   "086.jpg",
+   "099.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "M24",
+  "name": "bestickte Blusen",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Stickerei / Kleidung",
+  "kontakt": "",
+  "gruppe": "Stickerei",
+  "bilder": [
+   "104.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "M26",
+  "name": "Faserbilder / Kalebassen",
+  "typ": "Messestand",
+  "region": "Region offen",
+  "gewerk": "Kunsthandwerk gemischt",
+  "kontakt": "",
+  "gruppe": "Pflanzenfasern",
+  "bilder": [
+   "113.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "L01",
+  "name": "Arte Meche",
+  "typ": "Laden",
+  "region": "Lima",
+  "gewerk": "Ponchos, Capas, Ledermöbel; Groß- und Einzelhandel, Export",
+  "kontakt": "Av. La Marina 884 (Tienda handschriftlich), Pueblo Libre, Lima · Tel. 463-2595 · Cel. 993 562 886 · artmeche@hotmail.com",
+  "gruppe": "Läden & Märkte",
+  "bilder": [],
+  "karten": [
+   "001.jpg",
+   "002.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "L02",
+  "name": "Alpaca Diana",
+  "typ": "Laden",
+  "region": "Region offen",
+  "gewerk": "Ponchos, Capas, Ruanas, Schals, Decken (Handabschluss)",
+  "kontakt": "RUC 10065814337",
+  "gruppe": "Läden & Märkte",
+  "bilder": [],
+  "karten": [
+   "004.jpg",
+   "009.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "L05",
+  "name": "Sumaq Llank'ay",
+  "typ": "Laden / Webzentrum",
+  "region": "Cusco",
+  "gewerk": "Weberei",
+  "kontakt": "",
+  "gruppe": "Weberei",
+  "bilder": [
+   "012.jpg"
+  ],
+  "karten": [],
+  "freigegeben": false
+ },
+ {
+  "id": "L09",
+  "name": "AllpaQ'Art",
+  "typ": "Laden / Marke",
+  "region": "Region offen",
+  "gewerk": "Alpaka-Pullover (100% Alpaca Super Fine)",
+  "kontakt": "WhatsApp 936 039 511 · 936 139 359",
+  "gruppe": "Strick",
+  "bilder": [],
+  "karten": [
+   "033.jpg",
+   "034.jpg"
+  ],
+  "freigegeben": false
+ },
+ {
+  "id": "L03",
+  "name": "Artesanía Alpaca Perú",
+  "typ": "Laden",
+  "region": "Lima",
+  "gewerk": "Pullover, Mützen, Schlüsselanhänger, Geldbörsen, Armbänder",
+  "kontakt": "Ilda Rosa Villalobos Bardales (Verkauf) · Av. La Marina Nº 884, Tda. 10A, Mercado Gran Inca, Lima · 974 178 466",
+  "gruppe": "Läden & Märkte",
+  "bilder": [],
+  "karten": [
+   "005.jpg"
+  ],
+  "freigegeben": false
+ }
+]
