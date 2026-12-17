@@ -53,7 +53,7 @@ export interface Env {
   UPLOAD_KEY?: string; // Passwort für /hochladen (Geheimnis)
 }
 
-const VERSION = 3;
+const VERSION = 4;
 const UEBERSETZEN_PRO_STUNDE = 120;
 
 export const SPRACHEN: Record<string, string> = {

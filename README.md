@@ -1,4 +1,6 @@
-# procraftskills – Worker v3 (17.12.2026) · NICHT deployt
+# procraftskills – Worker v4 (17.12.2026) · NICHT deployt
+
+v4 = v3 mit Space-Aufbau: kompakter Kopf als Karte, drei Spalten (Filter · Inhalt · Info), Landschaft Ollantaytambo als Seitenhintergrund (public/bilder/hg_landschaft.jpg). Ältere Stände: procraftskills_v3, v2, v1.
 
 Helle Oberfläche „Sonne“, echte Fotos aus Peru. Neu in v3:
 - **Linke Spalte:** Länder (Peru aktiv, Mexiko/Guatemala/Bolivien/Ecuador/Kolumbien/Dänemark „bald“), Regionen, Handwerk – mit Fotos im Hintergrund.
@@ -21,12 +23,12 @@ Helle Oberfläche „Sonne“, echte Fotos aus Peru. Neu in v3:
 ## Dateien
 | Datei | Inhalt |
 |---|---|
-| index.ts | Worker, VERSION 3 |
+| index.ts | Worker, VERSION 4 |
 | app.html + werkstaetten.json | Fassung **mit Namen** (37 Werkstätten) – nur intern |
 | anon/app.html + anon/werkstaetten.json | Fassung **ohne Namen/Schilder/Kontakte** (23) – für eine öffentliche Live-Demo |
 | hochladen.html | Hochlade-Seite |
 | public/bilder, public/logo | Fotos und Icon |
-| wrangler.toml | Name `procraftskills-v3`, Assets, R2-Bucket `BILDER` |
+| wrangler.toml | Name `procraftskills-v4`, Assets, R2-Bucket `BILDER` |
 
 ## Live schalten (einmalig)
 1. Cloudflare → R2 → Bucket `procraftskills-bilder` anlegen.
